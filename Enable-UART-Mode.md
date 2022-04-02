@@ -5,16 +5,13 @@ Why UART? You can run the drivers silently and switch between stealthchop (silen
 ## Hardware
 Do not worry that your board does not look like this, it is the same jumper setting for Robin
 Pro V1.0 (in the Arist-D STD/PRO versions)
-1
+![artist-d-uart.jpg](artist-d-stock-jumper.jpg)
 This is very straightforward, remove all the jumpers beneath the TMC driver.
-Place just one single jumper as displayed and put the TMC driver back in place (orientation
-matters, do not put it back in the incorrect way).
-Artist-D Standard : do not adjust the jumpers underneath the Extruder drivers as they are
-not TMC and cannot be altered to use UART). You can optionally purchase two more TMC
-drivers (e.g. 2208/2209) and replace the extruder drivers also.
-Artist-D Pro : it is advisable that you do enable UART on the extruders (so you can adjust
-current via gcode). So do these jumper settings underneath all the drivers on the board.
-
+Place just one single jumper as displayed and put the TMC driver back in place (orientation matters, do not put it back in the incorrect way).
+![Artist-D UART Config](artist-d-uart-config.jpg)
+Artist-D Standard : do not adjust the jumpers underneath the Extruder drivers as they are not TMC and cannot be altered to use UART). You can optionally purchase two more TMC drivers (e.g. 2208/2209) and replace the extruder drivers also.
+Artist-D Pro : it is advisable that you do enable UART on the extruders (so you can adjust current via gcode). So do these jumper settings underneath all the drivers on the board.
+![Artist-D UART Pro Config Complete](artist-d-uart.jpg)
 ## Firmware:
 If you are using the Twinkie Version of the firmware most of these settings have already been configured, you'll only need to change the DRIVER_TYPE from standalone to the appropriate driver TMC2209.
 
